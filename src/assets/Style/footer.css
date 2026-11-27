@@ -1,0 +1,183 @@
+/* Footer box */
+.footer {
+    position: relative;
+    width: 100%;
+    padding: 110px 6% 0 6%;
+    background-color: #050505;
+    background-image: radial-gradient(circle at 85% 0%, rgba(0, 150, 220, 0.3), #050505 60%);
+    border-top: 1px solid rgba(0, 190, 255, 0.35);
+    box-shadow: 0 -2px 20px rgba(0, 190, 255, 0.2);
+}
+
+/* Fish image - half outside the footer top, so it pops out */
+.footer-fish {
+    position: absolute;
+    top: -50px;
+    right: 6%;
+    width: 240px;
+    z-index: 5;
+    filter: drop-shadow(0 0 25px rgba(30, 200, 255, 0.7));
+    pointer-events: none;
+}
+
+
+/* 4 columns */
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    padding-bottom: 50px;
+}
+
+/* Logo */
+.footer-logo {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.7rem;
+    font-weight: 900;
+    letter-spacing: 3px;
+    color: #ffffff;
+    margin-bottom: 16px;
+}
+
+.footer-logo span {
+    color: #1ec8ff;
+    text-shadow: 0 0 10px #1ec8ff;
+}
+
+/* Paragraph text */
+.footer-text {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.9rem;
+    line-height: 1.7;
+    color: #b8c7d1;
+    margin-bottom: 20px;
+}
+
+/* Social icons row */
+.footer-social {
+    display: flex;
+    gap: 12px;
+}
+
+.social-icon {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    color: #1ec8ff;
+    text-decoration: none;
+    border: 1px solid #1ec8ff;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+    background-color: #1ec8ff;
+    color: #050505;
+    box-shadow: 0 0 15px rgba(30, 200, 255, 0.8);
+}
+
+/* Column headings */
+.footer-heading {
+    position: relative;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #ffffff;
+    margin-bottom: 24px;
+    padding-bottom: 10px;
+}
+
+/* Small neon line under heading */
+.footer-heading::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 40px;
+    height: 2px;
+    background-color: #1ec8ff;
+    box-shadow: 0 0 8px #1ec8ff;
+}
+
+/* Lists - no left space */
+.footer-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.footer-list li {
+    margin-bottom: 14px;
+}
+
+/* Links */
+.footer-link {
+    display: inline-block;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.92rem;
+    text-decoration: none;
+    color: #b8c7d1;
+    transition: all 0.3s ease;
+}
+
+.footer-link:hover {
+    color: #1ec8ff;
+    transform: translateX(6px);
+}
+
+/* Contact rows (icon + text) */
+.footer-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.92rem;
+    color: #b8c7d1;
+}
+
+.info-icon {
+    font-size: 1rem;
+    color: #1ec8ff;
+    flex-shrink: 0;
+}
+
+/* Bottom copyright line */
+.footer-bottom {
+    padding: 20px 0;
+    text-align: center;
+    border-top: 1px solid rgba(0, 190, 255, 0.2);
+}
+
+.footer-bottom p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.85rem;
+    color: #7f93a0;
+}
+
+/* Tablet - 2 columns */
+@media (max-width: 900px) {
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-fish {
+        width: 170px;
+        top: -70px;
+    }
+}
+
+/* Mobile - 1 column */
+@media (max-width: 550px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-fish {
+        width: 120px;
+        top: -50px;
+    }
+}

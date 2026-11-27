@@ -1,0 +1,117 @@
+/* Google fonts (if already linked in index.html, this is just extra) */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Poppins:wght@400;500;600&display=swap');
+
+/* Page basic settings - stops sideways scroll */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    background-color: #050505;
+    overflow-x: hidden;
+}
+
+/* Navbar box */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    width: 100%;
+    height: 70px;
+    padding: 0 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #050505;
+    background-image: radial-gradient(circle at 70% 50%, rgba(0, 150, 220, 0.35), #050505 65%);
+    border-bottom: 1px solid rgba(0, 190, 255, 0.35);
+    box-shadow: 0 2px 20px rgba(0, 190, 255, 0.25);
+}
+
+/* Logo */
+.logo {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.7rem;
+    font-weight: 900;
+    letter-spacing: 3px;
+    color: #ffffff;
+}
+
+/* AURA part in neon blue */
+.logo span {
+    color: #1ec8ff;
+    text-shadow: 0 0 10px #1ec8ff;
+}
+
+/* Menu list */
+.nav-menu {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+/* Each link */
+.nav-link {
+    position: relative;
+    padding: 6px 0;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+    text-decoration: none;
+    color: #b8c7d1;
+    transition: color 0.3s ease;
+}
+
+/* The line under the link - starts with 0 width */
+.nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: #1ec8ff;
+    box-shadow: 0 0 8px #1ec8ff;
+    transition: width 0.4s ease;
+}
+
+/* Hover - text glows and line grows */
+.nav-link:hover {
+    color: #ffffff;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+/* Active link - line stays full */
+.nav-link.active {
+    color: #1ec8ff;
+}
+
+.nav-link.active::after {
+    width: 100%;
+}
+
+/* Small screens */
+@media (max-width: 700px) {
+    .navbar {
+        padding: 0 4%;
+    }
+
+    .logo {
+        font-size: 1.1rem;
+        letter-spacing: 1px;
+    }
+
+    .nav-menu {
+        gap: 14px;
+    }
+
+    .nav-link {
+        font-size: 0.8rem;
+    }
+}

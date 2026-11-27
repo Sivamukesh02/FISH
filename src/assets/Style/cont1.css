@@ -1,0 +1,187 @@
+/* Section with white background */
+.cont1 {
+    width: 100%;
+    padding: 90px 6%;
+    overflow: hidden;
+    background-color: #ffffff;
+}
+
+/* Big bold heading */
+.cont1-heading {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(1.8rem, 3.5vw, 3rem);
+    font-weight: 900;
+    letter-spacing: 2px;
+    text-align: center;
+    text-transform: uppercase;
+    color: #050505;
+}
+
+/* Blue word in heading */
+.cont1-heading span {
+    color: #0096c7;
+}
+
+/* Small blue line under heading */
+.heading-line {
+    width: 80px;
+    height: 4px;
+    margin: 16px auto 60px auto;
+    background-color: #0096c7;
+    border-radius: 4px;
+}
+
+/* 4 services row */
+.service-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+/* Each service box */
+.service-box {
+    padding: 10px 30px;
+    text-align: center;
+    border-right: 2px solid rgba(0, 150, 199, 0.35);
+}
+
+/* No line after the last box */
+.service-box:last-child {
+    border-right: none;
+}
+
+/* Service icon */
+.service-icon {
+    font-size: 3rem;
+    color: #0096c7;
+    margin-bottom: 20px;
+    transition: transform 0.4s ease;
+}
+
+.service-box:hover .service-icon {
+    transform: translateY(-8px);
+}
+
+/* Service title */
+.service-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #050505;
+    margin-bottom: 12px;
+}
+
+/* Service text */
+.service-text {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.92rem;
+    line-height: 1.7;
+    color: #3d4f5c;
+}
+
+/* Space above second heading */
+.card-heading {
+    margin-top: 100px;
+}
+
+/* 3 cards row */
+.card-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/* Each card - blue and black */
+.tip-card {
+    padding: 40px 32px;
+    background-color: #050505;
+    background-image: linear-gradient(135deg, #0b4f78, #050505 80%);
+    border: 1px solid rgba(30, 200, 255, 0.5);
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(30, 200, 255, 0.2);
+    transition: all 0.4s ease;
+}
+
+.tip-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 30px rgba(30, 200, 255, 0.6);
+}
+
+/* Card icon */
+.tip-icon {
+    font-size: 2.4rem;
+    color: #1ec8ff;
+    margin-bottom: 20px;
+    filter: drop-shadow(0 0 8px rgba(30, 200, 255, 0.8));
+}
+
+/* Card title */
+.tip-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 14px;
+}
+
+/* Card text */
+.tip-text {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.92rem;
+    line-height: 1.7;
+    color: #b8c7d1;
+    margin-bottom: 24px;
+}
+
+/* Card button */
+.tip-btn {
+    display: inline-block;
+    padding: 10px 26px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    color: #1ec8ff;
+    border: 2px solid #1ec8ff;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+.tip-btn:hover {
+    background-color: #1ec8ff;
+    color: #050505;
+    box-shadow: 0 0 15px rgba(30, 200, 255, 0.8);
+}
+
+/* Tablet - 2 services, cards 1 per row */
+@media (max-width: 900px) {
+    .service-row {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 40px;
+    }
+
+    /* Line only after the left boxes */
+    .service-box:nth-child(2) {
+        border-right: none;
+    }
+
+    .card-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Mobile - 1 service per row */
+@media (max-width: 550px) {
+    .service-row {
+        grid-template-columns: 1fr;
+    }
+
+    .service-box {
+        border-right: none;
+        border-bottom: 2px solid rgba(0, 150, 199, 0.35);
+        padding-bottom: 30px;
+    }
+
+    .service-box:last-child {
+        border-bottom: none;
+    }
+}

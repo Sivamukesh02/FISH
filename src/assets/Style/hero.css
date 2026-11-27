@@ -1,0 +1,215 @@
+/* Hero section - sits right under the navbar */
+.hero {
+    position: relative;
+    width: 100%;
+    height: calc(100vh - 70px);
+    min-height: 520px;
+    overflow: hidden;
+    background-color: #050505;
+    background-image: radial-gradient(circle at 70% 50%, rgba(0, 150, 220, 0.35), #050505 65%);
+}
+
+/* Tank image stretched to cover the full hero */
+.hero-tank {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    z-index: 2;
+    pointer-events: none;
+}
+
+/* Leaf on the top right corner of the tank */
+.hero-leaf {
+    position: absolute;
+    top: 0;
+    right: 1%;
+    width: clamp(120px, 15vw, 280px);
+    z-index: 4;
+    pointer-events: none;
+    transform-origin: top right;
+    animation: leafMove 5s ease-in-out infinite;
+}
+
+/* Leaf moves slowly like it is in the wind */
+@keyframes leafMove {
+    0% {
+        transform: rotate(0deg);
+    }
+    50% {
+        transform: rotate(3deg);
+    }
+    100% {
+        transform: rotate(0deg);
+    }
+}
+
+/* Area inside the tank glass */
+.hero-content {
+    position: absolute;
+    top: 21%;
+    bottom: 18%;
+    left: 9%;
+    right: 9%;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Left text box */
+.hero-text {
+    width: 50%;
+}
+
+/* Small top line */
+.hero-tag {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 4px;
+    color: #1ec8ff;
+    margin-bottom: 12px;
+}
+
+/* Big bold heading */
+.hero-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(2rem, 4.6vw, 4.6rem);
+    font-weight: 900;
+    line-height: 1.1;
+    color: #ffffff;
+    margin-bottom: 16px;
+}
+
+/* Second line - only outline (no fill) */
+.hero-outline {
+    display: block;
+    color: transparent;
+    -webkit-text-stroke: 2px #1ec8ff;
+    text-shadow: 0 0 25px rgba(30, 200, 255, 0.6);
+}
+
+/* Paragraph */
+.hero-desc {
+    font-family: 'Poppins', sans-serif;
+    font-size: clamp(0.8rem, 1.1vw, 1.05rem);
+    line-height: 1.7;
+    color: #b8c7d1;
+    margin-bottom: 24px;
+    max-width: 480px;
+}
+
+/* Buttons row */
+.hero-buttons {
+    display: flex;
+    gap: 16px;
+}
+
+/* Filled button */
+.btn-fill {
+    padding: 12px 30px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+    color: #050505;
+    background-color: #1ec8ff;
+    border: 2px solid #1ec8ff;
+    border-radius: 30px;
+    box-shadow: 0 0 18px rgba(30, 200, 255, 0.7);
+    transition: all 0.3s ease;
+}
+
+.btn-fill:hover {
+    background-color: transparent;
+    color: #1ec8ff;
+}
+
+/* Outline button */
+.btn-line {
+    padding: 12px 30px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+    color: #ffffff;
+    background-color: transparent;
+    border: 2px solid #1ec8ff;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+.btn-line:hover {
+    background-color: #1ec8ff;
+    color: #050505;
+    box-shadow: 0 0 18px rgba(30, 200, 255, 0.7);
+}
+
+/* Right fish box */
+.hero-fish {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Fish image floats up and down */
+.fish-img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 0 25px rgba(30, 200, 255, 0.5));
+    animation: floatFish 4s ease-in-out infinite;
+}
+
+@keyframes floatFish {
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-15px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+/* Small screens */
+@media (max-width: 800px) {
+    .hero {
+        height: 650px;
+    }
+
+    .hero-leaf {
+        width: 100px;
+    }
+
+    .hero-content {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        top: 20%;
+        bottom: 16%;
+    }
+
+    .hero-text {
+        width: 100%;
+    }
+
+    .hero-desc {
+        display: none;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-fish {
+        width: 70%;
+        height: 40%;
+    }
+}

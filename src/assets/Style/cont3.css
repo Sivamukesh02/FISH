@@ -1,0 +1,119 @@
+/* Section - white space around the box */
+.cont3 {
+    width: 100%;
+    padding: 40px 6% 90px 6%;
+    overflow: hidden;
+    background-color: #ffffff;
+}
+
+/* Rounded blue and black box */
+.cont3-box {
+    position: relative;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 90px 40px;
+    text-align: center;
+    overflow: hidden;
+    background-color: #050505;
+    background-image: linear-gradient(135deg, #0b6fa4, #050505 70%);
+    border: 1px solid rgba(30, 200, 255, 0.5);
+    border-radius: 30px;
+    box-shadow: 0 0 40px rgba(30, 200, 255, 0.35);
+}
+
+/* Glow circles in background */
+.glow {
+    position: absolute;
+    border-radius: 50%;
+    background-color: rgba(30, 200, 255, 0.18);
+    filter: blur(40px);
+}
+
+.glow-one {
+    width: 260px;
+    height: 260px;
+    top: -80px;
+    left: -60px;
+}
+
+.glow-two {
+    width: 320px;
+    height: 320px;
+    bottom: -120px;
+    right: -80px;
+}
+
+/* Slogan */
+.cont3-slogan {
+    position: relative;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 500;
+    letter-spacing: 5px;
+    color: #1ec8ff;
+    margin-bottom: 18px;
+}
+
+/* Big bold heading */
+.cont3-heading {
+    position: relative;
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(1.8rem, 4vw, 3.4rem);
+    font-weight: 900;
+    line-height: 1.2;
+    text-transform: uppercase;
+    color: #ffffff;
+    margin-bottom: 22px;
+}
+
+/* Blue neon words */
+.cont3-heading span {
+    color: #1ec8ff;
+    text-shadow: 0 0 15px rgba(30, 200, 255, 0.8);
+}
+
+/* Paragraph */
+.cont3-text {
+    position: relative;
+    max-width: 650px;
+    margin: 0 auto 34px auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #b8c7d1;
+}
+
+/* Button */
+.cont3-btn {
+    position: relative;
+    display: inline-block;
+    padding: 14px 40px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    color: #050505;
+    background-color: #1ec8ff;
+    border: 2px solid #1ec8ff;
+    border-radius: 40px;
+    box-shadow: 0 0 20px rgba(30, 200, 255, 0.7);
+    transition: all 0.3s ease;
+}
+
+.cont3-btn:hover {
+    background-color: transparent;
+    color: #1ec8ff;
+}
+
+/* Small screens */
+@media (max-width: 600px) {
+    .cont3-box {
+        padding: 60px 20px;
+        border-radius: 20px;
+    }
+
+    .cont3-slogan {
+        letter-spacing: 2px;
+        font-size: 0.75rem;
+    }
+}

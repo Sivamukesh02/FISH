@@ -1,0 +1,207 @@
+/* About section - white background */
+.about {
+    position: relative;
+    width: 100%;
+    min-height: calc(100vh - 70px);
+    padding: 70px 6%;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background-color: #ffffff;
+}
+
+/* Blue and black panel - right side to half screen */
+.about-panel {
+    position: absolute;
+    top: 12%;
+    bottom: 12%;
+    right: 0;
+    width: 50%;
+    background-color: #050505;
+    background-image: linear-gradient(135deg, #0b6fa4, #050505 75%);
+    box-shadow: 0 0 40px rgba(30, 200, 255, 0.35);
+    /* half round on the left side only */
+    border-top-left-radius: 50%;
+    border-bottom-left-radius: 50%;
+}
+
+/* Box that holds the fish - covers full section height */
+.about-fish-box {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 6%;
+    width: 46%;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Fish is bigger than the panel, so it comes out (3D look) */
+.about-fish {
+    width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 25px 30px rgba(0, 0, 0, 0.6));
+    animation: zoomFish 5s ease-in-out infinite;
+}
+
+/* Fish zooms in and out slowly */
+@keyframes zoomFish {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.08);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Left content */
+.about-content {
+    position: relative;
+    z-index: 3;
+    width: 44%;
+}
+
+/* Small top line */
+.about-tag {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 4px;
+    color: #0096c7;
+    margin-bottom: 10px;
+}
+
+/* Big bold heading */
+.about-heading {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(2rem, 4vw, 3.6rem);
+    font-weight: 900;
+    line-height: 1.1;
+    text-transform: uppercase;
+    color: #050505;
+}
+
+/* Blue word */
+.about-heading span {
+    color: #0096c7;
+}
+
+/* Small blue line under heading */
+.about-line {
+    width: 80px;
+    height: 4px;
+    margin: 18px 0 24px 0;
+    background-color: #0096c7;
+    border-radius: 4px;
+}
+
+/* Paragraphs */
+.about-text {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.98rem;
+    line-height: 1.8;
+    color: #3d4f5c;
+    margin-bottom: 16px;
+}
+
+/* Check list */
+.about-list {
+    list-style: none;
+    margin: 20px 0 28px 0;
+    padding: 0;
+}
+
+.about-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.98rem;
+    font-weight: 500;
+    color: #050505;
+}
+
+.about-check {
+    font-size: 1.1rem;
+    color: #0096c7;
+    flex-shrink: 0;
+}
+
+/* Numbers row */
+.about-stats {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 32px;
+}
+
+.stat-number {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.9rem;
+    font-weight: 900;
+    color: #0096c7;
+}
+
+.stat-label {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.9rem;
+    color: #3d4f5c;
+}
+
+/* Button */
+.about-btn {
+    display: inline-block;
+    padding: 12px 34px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #050505;
+    border: 2px solid #050505;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+.about-btn:hover {
+    background-color: transparent;
+    color: #050505;
+}
+
+/* Tablet and mobile - panel goes to bottom */
+@media (max-width: 900px) {
+    .about {
+        display: block;
+        min-height: 1000px;
+    }
+
+    .about-content {
+        width: 100%;
+        padding-bottom: 420px;
+    }
+
+    .about-panel {
+        top: auto;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        width: 100%;
+        height: 40%;
+        border-radius: 50% 50% 0 0;
+    }
+
+    .about-fish-box {
+        top: auto;
+        bottom: 0;
+        left: 10%;
+        right: 10%;
+        width: auto;
+        height: 48%;
+    }
+}
